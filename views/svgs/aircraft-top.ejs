@@ -1,0 +1,95 @@
+<svg viewBox="0 0 420 520" class="bp-svg" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- ===== CENTERLINE ===== -->
+  <line class="bp-path thin" x1="210" y1="0" x2="210" y2="520"/>
+
+  <!-- ===== FUSELAGE ===== -->
+  <path class="bp-path primary"
+    d="
+      M210 18
+      C232 18 246 52 246 110
+      L246 350
+      C246 420 232 480 210 502
+      C188 480 174 420 174 350
+      L174 110
+      C174 52 188 18 210 18
+      Z
+    "/>
+
+  <!-- ===== COCKPIT / CANOPY ===== -->
+ 
+
+  <!-- ===== MAIN WINGS (MOVED UP) ===== -->
+  <!-- Left wing -->
+  <path class="bp-path primary"
+    d="
+      M174 215
+      L48 255
+      L48 285
+      L174 265
+      Z
+    "/>
+
+  <!-- Right wing -->
+  <path class="bp-path primary"
+    d="
+      M246 215
+      L372 255
+      L372 285
+      L246 265
+      Z
+    "/>
+
+  <!-- Wing root reference -->
+  <line class="bp-path thin" x1="174" y1="240" x2="246" y2="240"/>
+
+  <!-- ===== HORIZONTAL STABILIZER ===== -->
+  <!-- Left -->
+  <path class="bp-path"
+    d="
+      M188 395
+      L118 425
+      L118 448
+      L188 430
+      Z
+    "/>
+
+  <!-- Right -->
+  <path class="bp-path"
+    d="
+      M232 395
+      L302 425
+      L302 448
+      L232 430
+      Z
+    "/>
+
+  <!-- ===== VERTICAL FIN (TOP EDGE) ===== -->
+  <path class="bp-path"
+    d="
+      M198 430
+      L222 430
+      L222 475
+      L198 475
+      Z
+    "/>
+
+  <!-- ===== PROPELLER HUB ===== -->
+  <circle class="bp-path" cx="210" cy="92" r="6"/>
+  <ellipse class="bp-path thin" cx="210" cy="92" rx="26" ry="6"/>
+
+  <!-- ===== DATUM POINTS ===== -->
+  <circle class="bp-path thin" cx="210" cy="240" r="2"/>
+  <circle class="bp-path thin" cx="210" cy="320" r="2"/>
+
+  <!-- ===== LABELS ===== -->
+  <line class="bp-leader" x1="246" y1="140" x2="320" y2="110"/>
+  <text class="bp-label" x="326" y="106">Fuselage</text>
+
+  <line class="bp-leader" x1="48" y1="270" x2="18" y2="305"/>
+  <text class="bp-label" x="16" y="318">Main Wing</text>
+
+  <line class="bp-leader" x1="302" y1="440" x2="350" y2="470"/>
+  <text class="bp-label" x="356" y="474">Horizontal Stabilizer</text>
+
+</svg>

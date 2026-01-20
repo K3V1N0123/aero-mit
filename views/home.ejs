@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AeroMIT</title>
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+
+
+<%- include("partials/navbar") %>
+
+
+
+<section class="hero blueprint-hero" id="blueprint-hero">
+
+  <!-- TOP ZONE: Side and Top Views -->
+  <div class="bp-zone bp-top">
+    <div class="bp-item top-left">
+      <%- include("svgs/aircraft-side") %>
+    </div>
+    <div class="bp-item top-right">
+      <%- include("svgs/aircraft-top") %>
+    </div>
+  </div>
+
+  <div class="hero-content">
+    <h1><span>AM</span>16</h1>
+    <p>Manipal Institute of Technology's Aerospace Society</p>
+  </div>
+
+  <!-- BOTTOM ZONE: Hexacopter and Front View -->
+  <div class="bp-zone bp-bottom">
+    <div class="bp-item bottom-left">
+      <%- include("svgs/hexacopter") %>
+    </div>
+    <div class="bp-item bottom-right">
+      <%- include("svgs/aircraft-front") %>
+    </div>
+  </div>
+
+</section>
+
+
+
+
+<!-- SUBSYSTEMS -->
+<section class="section blueprint-section reveal">
+  <h2>Our Subsystems</h2>
+
+  <div class="subsystems">
+
+    <!-- Structures & Composites -->
+
+    <div class="subsystem-card">
+      <div class="subsystem-icon">
+        <%- include("svgs/structure") %>
+      </div>
+      <h3>Structures & Composites</h3>
+      <p>Lightweight, high-strength aerospace structures.</p>
+    </div>
+
+    <!-- Aerodynamics -->
+    <div class="subsystem-card">
+      <div class="subsystem-icon">
+        <%- include("svgs/aerodynamics") %>
+      </div>
+      <h3>Aerodynamics</h3>
+      <p>Airflow analysis, lift, drag and performance optimization.</p>
+    </div>
+
+
+
+    <!-- Autonomous Drone Research -->
+    <div class="subsystem-card">
+      <div class="subsystem-icon">
+       <%- include("svgs/drone") %>
+      </div>
+      <h3>Autonomous Drone Research</h3>
+      <p>Autonomy, control systems and intelligent flight.</p>
+    </div>
+
+    <!-- Management -->
+    <div class="subsystem-card">
+      <div class="subsystem-icon">
+        <%- include("svgs/management") %>
+      </div>
+      <h3>Management</h3>
+      <p>Operations, sponsorships and execution.</p>
+    </div>
+
+  </div>
+</section>
+
+<%- include("partials/footer") %>
+
+<script href="/js/main.js"></script>
+<script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+
+
+
+
+</body>
+</html>

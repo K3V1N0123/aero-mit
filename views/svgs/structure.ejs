@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>structures</title>
+    <link rel="stylesheet" href="public/css/main.css">
+</head>
+<body>
+    <svg viewBox="0 0 120 120"
+     class="subsystem-svg svg-path"
+     style="color: var(--blue);">
+
+  <!-- Outer Ring -->
+  <circle cx="60" cy="60" r="52"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="4"/>
+
+  <!-- Gear -->
+  <circle cx="60" cy="60" r="26"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="6"/>
+
+  <!-- Gear Teeth -->
+  <path d="M60 10 V22
+           M60 98 V110
+           M10 60 H22
+           M98 60 H110"
+    stroke="currentColor"
+    stroke-width="6"/>
+
+  <!-- Cross Bracing -->
+  <path d="M44 44 L76 76
+           M76 44 L44 76"
+    stroke="currentColor"
+    stroke-width="4"/>
+</svg>
+<script href="/js/main.js"></script>
+</body>
+</html>
