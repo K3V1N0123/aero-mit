@@ -68,6 +68,8 @@ body.page-loaded {
   font-weight: 700;
   letter-spacing: 2px;
   color: #66c2ff;
+
+  background-color: transparent; /* Removes any background color */
 }
 
 /* ===== LINKS ===== */
@@ -172,6 +174,15 @@ body.page-loaded {
     height: 56px;
     padding: 0 20px;
   }
+
+  .nav-logo {
+    font-size: 1.2rem; /* Slightly smaller font size for mobile */
+  }
+
+  .hero-logo {
+    width: 140px; /* Reduce width for smaller screens */
+    margin-bottom: 16px; /* Adjust spacing */
+  }
 }
 
 
@@ -183,6 +194,12 @@ body.page-loaded {
   align-items: center;
   justify-content: center;
   text-align: center;
+}
+
+.hero-logo {
+  width: 850px;
+  height: auto;
+  margin-bottom: 24px;
 }
 
 .hero h1 {
@@ -438,7 +455,7 @@ body.page-exit {
 
 /* Blueprint items */
 .bp-item {
-  opacity: 0.85;
+  opacity: 0.95;
 }
 
 /* Individual placements */
@@ -531,13 +548,10 @@ body.page-exit {
   transition: opacity 0.8s ease;
 }
 
-/* When SVG is "ready", reveal them */
-.bp-svg.show-labels .bp-leader {
-  opacity: 0.6;
-}
+
 
 .bp-svg.show-labels .bp-label {
-  opacity: 0.75;
+  opacity: 0.85;
 }
 .top-left { width: 28%; }
 .top-right { width: 24%; }
